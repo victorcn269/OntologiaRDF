@@ -1,0 +1,365 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12/"
+     xml:base="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-12="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#hasDeviceFailure -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#hasDeviceFailure">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#DeviceFailure"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#hasManufacturer -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#hasManufacturer">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Manufacturer"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#deviceId -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#deviceId">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#deviceName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#deviceName">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#ActiveDevice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#ActiveDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device"/>
+        <rdfs:comment>Active medical device</rdfs:comment>
+        <rdfs:label>Active Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#ActiveImplant -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#ActiveImplant">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device"/>
+        <rdfs:comment>Active Implant</rdfs:comment>
+        <rdfs:label>Active Implant</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#CybersecurityRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#CybersecurityRisk">
+        <rdfs:comment>Risk category: cybersecurity</rdfs:comment>
+        <rdfs:label>Cybersecurity Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Defibrillator_External -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Defibrillator_External">
+        <rdfs:seeAlso>http://dbpedia.org/resource/Defibrillator</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#hasDeviceFailure"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#hasManufacturer"/>
+                <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment>Medical device</rdfs:comment>
+        <rdfs:label>Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#DeviceFailure -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#DeviceFailure">
+        <rdfs:comment>Device Failure</rdfs:comment>
+        <rdfs:label>Device Failure</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#DiagnosticError -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#DiagnosticError">
+        <rdfs:comment>Risk category: diagnostic error</rdfs:comment>
+        <rdfs:label>Diagnostic Error</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#FSCA -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#FSCA">
+        <rdfs:comment>Field safety corrective action</rdfs:comment>
+        <rdfs:label>FSCA</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#ImplantableActiveDevice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#ImplantableActiveDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device"/>
+        <rdfs:comment>Active implantable medical device</rdfs:comment>
+        <rdfs:label>Implantable Active Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#ImplantableDevice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#ImplantableDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device"/>
+        <rdfs:comment>Implantable medical device</rdfs:comment>
+        <rdfs:label>Implantable Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#InSituCorrection -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#InSituCorrection">
+        <rdfs:comment>FSCA type: in-situ correction</rdfs:comment>
+        <rdfs:label>In-Situ Correction</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#InVitroDiagnosticDevice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#InVitroDiagnosticDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device"/>
+        <rdfs:comment>In Vitro Diagnostic Device</rdfs:comment>
+        <rdfs:label>In Vitro Diagnostic Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Incident -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Incident">
+        <rdfs:comment>Notified incident</rdfs:comment>
+        <rdfs:label>Incident</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Incident_External -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Incident_External">
+        <rdfs:seeAlso>http://dbpedia.org/resource/Incident</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Manufacturer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Manufacturer">
+        <rdfs:comment>Device manufacturer</rdfs:comment>
+        <rdfs:label>Manufacturer</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#MaterialRisk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#MaterialRisk">
+        <rdfs:comment>Risk category: material</rdfs:comment>
+        <rdfs:label>Material Risk</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Medtronic_External -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Medtronic_External">
+        <rdfs:seeAlso>http://dbpedia.org/resource/Meditronic</rdfs:seeAlso>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#PatientHarm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#PatientHarm">
+        <rdfs:comment>Risk category: patient harm</rdfs:comment>
+        <rdfs:label>Patient Harm</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Recall -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Recall">
+        <rdfs:comment>FSCA type: recall</rdfs:comment>
+        <rdfs:label>Recall</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#SafetyAlert -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#SafetyAlert">
+        <rdfs:comment>FSCA type: safety alert</rdfs:comment>
+        <rdfs:label>Safety Alert</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#SelfTestDevice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#SelfTestDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device"/>
+        <rdfs:comment>Self-Test Device</rdfs:comment>
+        <rdfs:label>Self-Test Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#SingleUseDevice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#SingleUseDevice">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device"/>
+        <rdfs:comment>Single-Use Device</rdfs:comment>
+        <rdfs:label>Single-Use Device</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#UserNotice -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#UserNotice">
+        <rdfs:comment>FSCA type: user notice</rdfs:comment>
+        <rdfs:label>User Notice</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Defibrillator4 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Defibrillator4">
+        <rdf:type rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Device"/>
+        <untitled-ontology-12:hasDeviceFailure rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Defibrillator4"/>
+        <untitled-ontology-12:hasManufacturer rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Meditronic"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#FSCA_001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#FSCA_001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#FSCA"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#FSCA_002 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#FSCA_002">
+        <rdf:type rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#FSCA"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Incident_001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Incident_001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Incident"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Meditronic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Meditronic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/asus/ontologies/2026/3/untitled-ontology-12#Manufacturer"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
